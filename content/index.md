@@ -9,7 +9,7 @@ seo:
 Doublage Vidéo IA & [Story Creator 9:16]{.text-primary}
 
 #description
-Traduisez et doublez vos vidéos avec clonage vocal CPU (**NeuTTS** & **Kokoro ONNX**) ou transformez vos contes et scripts en vidéos verticales 9:16 prêtes pour TikTok, Reels et Shorts.
+Traduisez et doublez vos vidéos avec **Supertonic 3 ONNX**, **NeuTTS** & **Kokoro ONNX** ou transformez vos contes et scripts en vidéos verticales 9:16 prêtes pour TikTok, Reels et Shorts.
 
 #links
   :::u-button
@@ -27,11 +27,11 @@ Traduisez et doublez vos vidéos avec clonage vocal CPU (**NeuTTS** & **Kokoro O
   color: neutral
   icon: i-lucide-download
   size: xl
-  to: https://github.com/STIFLEUR390/ngom-tauri/releases/tag/v0.2.8
+  to: https://github.com/STIFLEUR390/ngom-tauri/releases/tag/v0.2.9
   target: _blank
   variant: outline
   ---
-  Télécharger v0.2.8
+  Télécharger v0.2.9
   :::
 ::
 
@@ -49,7 +49,7 @@ Deux studios intégrés dans une seule application desktop
   Doublage Vidéo IA & [Clonage Vocal]{.text-primary}
   
   #description
-  Séparation voix/musique (HTDemucs), transcription & diarisation (**TinyASR** 7 langues / pyannote), traduction LLM (OpenRouter, OpenAI-like, DeepL, local) et synthèse vocale **NeuTTS** ou **Kokoro ONNX**.
+  Séparation voix/musique (**MDX-Net ONNX** `Kim_Vocal_2` + mode rapide), transcription (**TinyASR** 7 langues / pyannote), traduction LLM et synthèse vocale **Supertonic 3**, **NeuTTS** ou **Kokoro ONNX**.
   :::
 
   :::u-page-feature
@@ -85,6 +85,6 @@ Deux studios intégrés dans une seule application desktop
   Modèles [hors-ligne]{.text-primary} sur CPU
   
   #description
-  Pack `ngom-models` autonome (Kokoro ONNX, NeuTTS Mini, TinyASR, HTDemucs, pyannote) sans GPU requis, avec gestion sécurisée des clés API dans le trousseau OS.
+  Pack `ngom-models` autonome (**Supertonic 3**, Kokoro ONNX, NeuTTS Mini, TinyASR, MDX-Net `Kim_Vocal_2`, pyannote) sans GPU requis, avec gestion sécurisée des clés API dans le trousseau OS.
   :::
 ::
