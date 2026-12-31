@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="public/logo.png" alt="Ngom Studio" width="96" />
+</p>
+
 # Ngom Studio — Documentation Officielle
 
 Documentation officielle de **Ngom Studio** (`ngom-tauri`), propulsée par **Nuxt Docus** et déployée sur Vercel :
