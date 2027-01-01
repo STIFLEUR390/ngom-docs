@@ -8,7 +8,7 @@ Documentation officielle de **Ngom Studio** (`ngom-tauri`), propulsée par **Nux
 
 - **Documentation en ligne** : https://ngom-docs.vercel.app
 - **Dépôt applicatif** : https://github.com/STIFLEUR390/ngom-tauri
-- **Releases Desktop (v0.2.9)** : https://github.com/STIFLEUR390/ngom-tauri/releases/tag/v0.2.9
+- **Releases Desktop (v0.3.1)** : https://github.com/STIFLEUR390/ngom-tauri/releases/tag/v0.3.1
 
 ## Contenu de la documentation
 
