@@ -27,11 +27,11 @@ Traduisez et doublez vos vidéos avec **Supertonic 3 ONNX**, **NeuTTS** & **Koko
   color: neutral
   icon: i-lucide-download
   size: xl
-  to: https://github.com/STIFLEUR390/ngom-tauri/releases/tag/v0.3.1
+  to: https://github.com/STIFLEUR390/ngom-tauri/releases/tag/v0.3.2
   target: _blank
   variant: outline
   ---
-  Télécharger v0.3.1
+  Télécharger v0.3.2
   :::
 ::
 
